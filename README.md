@@ -9,7 +9,8 @@
 - category: 분류
 - created_at: 작성 시각
 
-배포 주소: (배포 후 적기)
+배포 주소: https://my-notes-21d7.vercel.app/
+
 
 ## 기술 스택
 React, Vite, React Router, Supabase, Vercel
